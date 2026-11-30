@@ -11,12 +11,12 @@ Repository ini berisi starter project REST API sistem perpustakaan menggunakan L
 ## Setup Awal
 
 Jalankan langkah berikut secara berurutan setelah clone repository:
-
+------------------------------------------------------------------ buat cpdelab5
 ```bash
-git clone https://github.com/nisrinan/CODELAB-4-WEB.git
-cd CODELAB-4-WEB
+git clone https://github.com/ssopiislam/Codelab-Modul-5.git
+cd Codelab-Modul-5
 composer install
-cp .env.example .env
+Copy-Item .env.example .env
 php artisan key:generate
 ```
 
@@ -24,7 +24,15 @@ Sesuaikan konfigurasi database di file `.env` (DB_DATABASE, DB_USERNAME, DB_PASS
 
 ```bash
 php artisan migrate --seed
+php artisan migrate
+
+9. Generate JWT secret:
+php artisan jwt:secret
+10. Jalankan Laravel:
+php artisan serve
+Buka http://127.0.0.1:8000.
 ```
+--------------------------------------------------------------------------------------------------------- sampe sini liat codelab5 nya
 
 Perintah ini akan membuat seluruh struktur table sekaligus mengisi data dummy member melalui seeder yang sudah disiapkan. Data dummy ini diperlukan karena endpoint borrow-book dan return-book membutuhkan `{id}` member yang valid — tanpa seeder, tabel members masih kosong dan tidak ada ID yang bisa dites.
 
